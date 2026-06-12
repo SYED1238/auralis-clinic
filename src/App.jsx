@@ -345,7 +345,7 @@ function App() {
                   className="w-full h-full object-cover opacity-90 hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 to-transparent"></div>
-                <div className="absolute bottom-4 left-4">
+                <div className="absolute top-4 left-4">
                   <span className="bg-ice-blue/20 text-ice-blue border border-ice-blue/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase backdrop-blur-md">
                     Auralis Medical Center
                   </span>
